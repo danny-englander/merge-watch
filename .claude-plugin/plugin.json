@@ -1,0 +1,20 @@
+{
+  "name": "merge-watch",
+  "version": "0.3.0",
+  "description": "Watches the pull requests a session opens and starts a turn when one is merged, and runs the repository's own post-merge steps from .claude/post-merge.md ([auto] ones on its own, [ask] ones after asking).",
+  "author": {
+    "name": "Danny Englander",
+    "url": "https://github.com/danny-englander"
+  },
+  "types": "./types/index.d.ts",
+  "homepage": "https://github.com/danny-englander/merge-watch",
+  "repository": "https://github.com/danny-englander/merge-watch",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "pull-request",
+    "merge",
+    "git",
+    "workflow"
+  ]
+}

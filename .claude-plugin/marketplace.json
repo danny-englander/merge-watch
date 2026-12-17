@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "merge-watch",
+  "description": "merge-watch: run each repository's own post-merge steps when a pull request merges.",
+  "owner": {
+    "name": "Danny Englander",
+    "url": "https://github.com/danny-englander"
+  },
+  "plugins": [
+    {
+      "name": "merge-watch",
+      "description": "Watches the pull requests a session opens and, when one merges on GitHub, starts a turn that runs the repository's post-merge steps from .claude/post-merge.md.",
+      "source": "./"
+    }
+  ]
+}
